@@ -1,0 +1,19 @@
+[project]
+name = "mnist-nn-scratch"
+version = "0.1.0"
+description = "Neural Network from scratch for MNIST"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<2.0.0",
+    "pandas>=2.1,<3.0.0",
+    "matplotlib>=3.8,<4.0.0"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
